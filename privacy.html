@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy policy — Codup Studio</title>
+  <meta name="description" content="How Codup Studio processes, stores and deletes data, including information received from YouTube and Meta APIs." />
+  <style>
+    :root {
+      --bg: #f5f7fa;
+      --panel: #ffffff;
+      --line: #dfe4ec;
+      --ink: #0b0e14;
+      --soft: #485364;
+      --dim: #5d6a7d;
+      --accent: #047857;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 40px 20px 56px; }
+    header { display: flex; align-items: center; gap: 12px; margin-bottom: 40px; }
+    .mark {
+      width: 38px; height: 38px; border-radius: 10px;
+      background: var(--accent); color: #fff;
+      display: grid; place-items: center;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px; font-weight: 700;
+    }
+    .brand { font-weight: 650; letter-spacing: -0.01em; }
+    .brand small {
+      display: block; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 10px; font-weight: 500; letter-spacing: 0.16em;
+      text-transform: uppercase; color: var(--dim);
+    }
+    main {
+      background: var(--panel); border: 1px solid var(--line);
+      border-radius: 16px; padding: 36px 32px;
+      box-shadow: 0 1px 2px rgba(16, 24, 40, 0.05), 0 24px 60px -40px rgba(16, 24, 40, 0.3);
+    }
+    h1 { margin: 0 0 8px; font-size: clamp(26px, 4vw, 34px); line-height: 1.15; letter-spacing: -0.02em; }
+    .updated { margin: 0 0 28px; color: var(--dim); font-size: 14px; }
+    h2 { margin: 30px 0 8px; font-size: 16px; letter-spacing: 0.01em; }
+    h3 { margin: 18px 0 6px; font-size: 14px; }
+    p { margin: 0 0 12px; color: var(--soft); }
+    ul { margin: 0 0 12px; padding-left: 20px; color: var(--soft); }
+    li { margin: 6px 0; }
+    a { color: var(--accent); text-underline-offset: 2px; }
+    a:hover { text-decoration-thickness: 2px; }
+    .callout {
+      margin: 18px 0; padding: 14px 16px; border-radius: 10px;
+      border: 1px solid var(--line); background: #fafbfd;
+      color: var(--dim); font-size: 14px;
+    }
+    footer {
+      margin-top: 28px; display: flex; flex-wrap: wrap; gap: 8px 18px;
+      align-items: center; justify-content: space-between;
+      color: var(--dim); font-size: 13px;
+    }
+    nav.links { display: flex; gap: 18px; }
+    @media (max-width: 560px) {
+      main { padding: 26px 20px; }
+      .wrap { padding-top: 28px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="mark">CS</div>
+      <div class="brand">Codup Studio<small>Ops console</small></div>
+    </header>
+
+    <main>
+      <h1>Privacy policy</h1>
+      <p class="updated">Last updated: 26 November 2026</p>
+
+      <p>
+        Codup Studio is a private, self-hosted application that helps one operator
+        prepare and publish their own videos to their own YouTube, Instagram and
+        Facebook accounts. This policy explains what the app processes and what it
+        does not.
+      </p>
+
+      <h2>1. Who operates the app</h2>
+      <p>
+        The app runs on the operator's personal computer. It is not a public service
+        and does not create accounts for other people. The operator connects only
+        channels they control. Questions or deletion requests can be sent through the
+        contact link at the bottom of this page.
+      </p>
+
+      <h2>2. Information the app processes</h2>
+      <h3>From Google / YouTube (with your authorization)</h3>
+      <ul>
+        <li>The channel identifier, channel title and the OAuth scopes you approved.</li>
+        <li>An OAuth refresh token, used to obtain short-lived access tokens.</li>
+        <li>Video details for uploads you initiate: the media file, title, description, tags, thumbnail, visibility and other settings you choose.</li>
+        <li>Identifiers and URLs of videos the app uploads, and whether a visibility change succeeded when you take a video down.</li>
+      </ul>
+      <p>
+        The app requests these Google scopes: <code>youtube.upload</code> (upload
+        videos), <code>youtube.readonly</code> (read channel and video details) and
+        <code>youtube</code> (manage the channel; used only to change a video's
+        visibility when you take it down). It does not read your subscribers,
+        comments, messages, or any other Google account data.
+      </p>
+
+      <h3>From Instagram and Facebook (with your authorization)</h3>
+      <ul>
+        <li>The connected Instagram account and Facebook page identifiers and display names.</li>
+        <li>Access tokens issued by Meta for the connected page.</li>
+        <li>Identifiers and URLs of posts the app publishes, plus status and error messages returned by the API.</li>
+      </ul>
+
+      <h3>Created by the app</h3>
+      <ul>
+        <li>Locally rendered video cuts, thumbnails and temporary files.</li>
+        <li>Video metadata you enter or that the app derives from the source file.</li>
+        <li>A local activity log used to show publishing status.</li>
+      </ul>
+
+      <h2>3. How the information is used</h2>
+      <ul>
+        <li>To render the aspect ratios each destination requires.</li>
+        <li>To publish a clip to the destinations you select, when you click publish.</li>
+        <li>To show connection status, token age and publication results in the app.</li>
+      </ul>
+      <p>
+        The app does not use your data for advertising, profiling, analytics or
+        training machine-learning models. It does not sell or rent data.
+      </p>
+
+      <h2>4. Storage and retention</h2>
+      <p>
+        Tokens, metadata and logs are stored in a local SQLite database on the
+        operator's computer. Media files are stored in a local folder. Nothing is
+        stored on a server controlled by a third party.
+      </p>
+      <ul>
+        <li>OAuth tokens remain until you disconnect the platform in Settings or remove the app's access from your Google or Meta account.</li>
+        <li>Media files remain until you delete the clip in the app, or until automatic cleanup removes files after a clip has been published everywhere.</li>
+        <li>Logs remain in the local database until the database is deleted.</li>
+      </ul>
+      <p>
+        You can delete all local data by removing the app's <code>data</code> directory
+        from the operator's computer.
+      </p>
+
+      <h2>5. Sharing</h2>
+      <p>
+        Data is sent only to the platform APIs needed to carry out an action you
+        requested: Google / YouTube and the Meta Graph API. No data is shared with
+        advertisers, data brokers or other third parties. The hosting provider for
+        this page only serves static HTML and does not receive app data or tokens.
+      </p>
+
+      <h2>6. Google API Services — Limited Use</h2>
+      <div class="callout">
+        Codup Studio's use and transfer to any other app of information received from
+        Google APIs will adhere to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noreferrer">Google API Services User Data Policy</a>,
+        including the Limited Use requirements.
+      </div>
+      <p>
+        Information received from Google APIs is used only to provide the features
+        described above. It is not transferred to third parties except as necessary to
+        provide those features, is not used for advertising, and is not read by humans
+        except when you ask for support or when required by law.
+      </p>
+
+      <h2>7. Cookies and tracking</h2>
+      <p>
+        The studio uses one session cookie to keep the operator signed in. This page is
+        static HTML and sets no cookies. The app does not include advertising trackers,
+        third-party analytics scripts or social widgets.
+      </p>
+
+      <h2>8. Your choices</h2>
+      <ul>
+        <li>Disconnect YouTube, Instagram or Facebook at any time in the app's Settings.</li>
+        <li>Revoke Google access at <a href="https://myaccount.google.com/permissions" rel="noreferrer">myaccount.google.com/permissions</a>.</li>
+        <li>Delete clips, rendered files and thumbnails from the app.</li>
+        <li>Request deletion of any remaining data through the contact link below.</li>
+      </ul>
+
+      <h2>9. Security</h2>
+      <p>
+        The app is password-protected and binds to the operator's machine. Tokens are
+        stored locally and are only sent over HTTPS to the platform APIs they belong
+        to. No method of storage is completely secure; the operator is responsible for
+        protecting access to the computer and its backups.
+      </p>
+
+      <h2>10. Children</h2>
+      <p>
+        The app is not directed to children under 13 and is not offered as a public
+        service.
+      </p>
+
+      <h2>11. Changes to this policy</h2>
+      <p>
+        If the app's data practices change, this page will be updated and the date at
+        the top will change.
+      </p>
+
+      <h2>12. Third-party terms</h2>
+      <p>
+        Use of YouTube is also governed by the
+        <a href="https://www.youtube.com/t/terms" rel="noreferrer">YouTube Terms of Service</a>
+        and the
+        <a href="https://policies.google.com/privacy" rel="noreferrer">Google Privacy Policy</a>.
+        Use of Instagram and Facebook is governed by Meta's terms and privacy policy.
+      </p>
+
+      <h2>13. Contact</h2>
+      <p>
+        For privacy questions or deletion requests, use the contact link below.
+      </p>
+    </main>
+
+    <footer>
+      <nav class="links">
+        <a href="index.html">Home</a>
+        <a href="terms.html">Terms</a>
+        <a href="https://github.com/dilludx" rel="noreferrer">Contact</a>
+      </nav>
+      <span>Codup Studio</span>
+    </footer>
+  </div>
+</body>
+</html>
